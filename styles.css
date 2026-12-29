@@ -1,1 +1,41 @@
 /*  your css code here. If applicable */
+.middle {
+            width: 100%;
+            border: 1px solid black;
+			border-collapse: collapse;
+        }
+
+        td {
+            border: 1px solid black;
+            padding: 1px;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .right {
+            text-align: right;
+        }
+
+        .green {
+            background-color: green;
+            height: 20px;
+        }
+
+        .blue {
+            background-color: blue;
+            height: 20px;
+        }
+
+        #table-2 {
+            margin-top: 60px;
+        }
+		#table-2 td{
+			height: 20px;
+		}
+
+        #table-3 {
+            margin-top: 60px;
+        }
+		
